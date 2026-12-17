@@ -1,0 +1,21 @@
+# Dataset folders
+/CUB_200_2011/
+/segmentations/
+
+# Compressed
+*.tgz
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Notebooks and OS
+.ipynb_checkpoints/
+.DS_Store
+
+# Model files
+*.pt
+*.pth
+checkpoints/
